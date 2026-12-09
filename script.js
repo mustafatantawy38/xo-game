@@ -58,3 +58,18 @@ const winningConditions = [
     [0, 4, 8],
     [2, 4, 6]
 ];
+
+function checkWinner() {
+    for (const condition of winningConditions) {
+        const [a, b, c] = condition;
+
+        if (
+            gameState[a] !== "" &&
+            gameState[a] === gameState[b] &&
+            gameState[b] === gameState[c]
+        ) {
+            endGame(`Player ${gameState[a]} wins!`);
+            return;
+        }
+    }
+}
