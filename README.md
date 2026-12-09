@@ -35,7 +35,7 @@ The game automatically detects winners and draws, and includes a scoreboard to t
 
 ## Live Demo
 
-Coming soon...
+[Play XO Game](https://mustafatantawy38.github.io/xo-game/)
 
 ## Repository
 
