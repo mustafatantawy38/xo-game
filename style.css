@@ -38,3 +38,33 @@ h1 {
     grid-template-rows: repeat(3, 100px);
     gap: 10px;
 }
+
+.cell {
+    background-color: #334155;
+    border: 2px solid #475569;
+    border-radius: 12px;
+    color: white;
+    font-size: 2.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.cell:hover {
+    background-color: #475569;
+}
+
+#restart {
+    background-color: #0ea5e9;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#restart:hover {
+    background-color: #0284c7;
+}
