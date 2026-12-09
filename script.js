@@ -82,13 +82,21 @@ function checkWinner() {
         const [a, b, c] = condition;
 
         if (
-            gameState[a] !== "" &&
-            gameState[a] === gameState[b] &&
-            gameState[b] === gameState[c]
-        ) {
-            endGame(`Player ${gameState[a]} wins!`);
-            return;
-        }
+    gameState[a] !== "" &&
+    gameState[a] === gameState[b] &&
+    gameState[b] === gameState[c]
+) {
+    if (gameState[a] === "X") {
+        scoreX++;
+    } else {
+        scoreO++;
+    }
+
+    updateScoreboard();
+
+    endGame(`Player ${gameState[a]} wins!`);
+    return;
+}
     }
 }
 
