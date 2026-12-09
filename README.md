@@ -40,3 +40,7 @@ The game automatically detects winners and draws, and includes a scoreboard to t
 ## Repository
 
 [GitHub Repository](https://github.com/mustafatantawy38/xo-game)
+
+## Screenshot
+
+![XO Game Screenshot](screenshots/game.png)
