@@ -11,3 +11,30 @@ body {
     color: white;
     min-height: 100vh;
 }
+
+.game-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 3rem;
+    color: #38bdf8;
+}
+
+#status {
+    font-size: 1.2rem;
+    color: #cbd5e1;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 10px;
+}
