@@ -40,3 +40,7 @@ function restartGame() {
 }
 
 restartButton.addEventListener("click", restartGame);
+function endGame(message) {
+    gameActive = false;
+    statusText.textContent = message;
+}
