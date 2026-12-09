@@ -91,3 +91,10 @@ function checkWinner() {
         }
     }
 }
+
+
+function updateScoreboard() {
+    scoreXText.textContent = scoreX;
+    scoreOText.textContent = scoreO;
+    drawScoreText.textContent = drawScore;
+}
