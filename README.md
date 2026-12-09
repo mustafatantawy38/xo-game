@@ -43,4 +43,4 @@ The game automatically detects winners and draws, and includes a scoreboard to t
 
 ## Screenshot
 
-![XO Game Screenshot](screenshots\game.png)
+![XO Game Screenshot](screenshots/game.png)
