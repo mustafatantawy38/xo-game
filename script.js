@@ -1,7 +1,7 @@
 
 const cells = document.querySelectorAll(".cell");
 const statusText = document.getElementById("status");
-const restartButton = document.getElementById("restart");
+const restartButton = document.getElementById("restart");const resetScoresButton = document.getElementById("reset-scores");
 
 
 const scoreXText = document.getElementById("score-x");
@@ -106,3 +106,12 @@ function updateScoreboard() {
     scoreOText.textContent = scoreO;
     drawScoreText.textContent = drawScore;
 }
+
+function resetScores() {
+    scoreX = 0;
+    scoreO = 0;
+    drawScore = 0;
+
+    updateScoreboard();
+}
+resetScoresButton.addEventListener("click", resetScores);
