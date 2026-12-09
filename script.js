@@ -3,9 +3,19 @@ const cells = document.querySelectorAll(".cell");
 const statusText = document.getElementById("status");
 const restartButton = document.getElementById("restart");
 
+
+const scoreXText = document.getElementById("score-x");
+const scoreOText = document.getElementById("score-o");
+const drawScoreText = document.getElementById("draw-score");
+
+let scoreX = 0;
+let scoreO = 0;
+let drawScore = 0;
+
 let currentPlayer = "X";
 let gameActive = true;
 let gameState = ["", "", "", "", "", "", "", "", ""];
+
 
 function handleCellClick(event) {
     const clickedCell = event.target;
