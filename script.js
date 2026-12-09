@@ -15,12 +15,20 @@ function handleCellClick(event) {
         return;
     }
 
-    gameState[clickedIndex] = currentPlayer;
-    clickedCell.textContent = currentPlayer;
+    
+gameState[clickedIndex] = currentPlayer;
+clickedCell.textContent = currentPlayer;
 
-    currentPlayer = currentPlayer === "X" ? "O" : "X";
+checkWinner();
 
-    statusText.textContent = `Player ${currentPlayer}'s turn`;
+if (!gameActive) {
+    return;
+}
+
+currentPlayer = currentPlayer === "X" ? "O" : "X";
+
+statusText.textContent = `Player ${currentPlayer}'s turn`;
+
 }
 
 cells.forEach(cell => {
